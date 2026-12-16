@@ -10,7 +10,13 @@
     {
       "source": "/og-card.png",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
+        { "key": "Cache-Control", "value": "public, max-age=600" }
+      ]
+    },
+    {
+      "source": "/og-card-light.png",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=600" }
       ]
     }
   ]
