@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+
+<title>박미희 | 드리밍모먼트 대표 · 모바일 명함</title>
+<meta name="description" content="AI·SNS 마케팅·창업 컨설턴트 · 강사 · 작가. 7년간 1,500명+ 소상공인·창업자를 만난 박미희 대표의 모바일 명함입니다. 연락처 저장, 카카오톡, 전화, 이메일까지 한 번에.">
+<link rel="canonical" href="https://ming-card.vercel.app/">
+
+<!-- 카카오톡·SNS 링크 미리보기 -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="박미희 · 드리밍모먼트">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="박미희 | 드리밍모먼트 대표 · 모바일 명함">
+<meta property="og:description" content="AI·SNS 마케팅 · 창업 컨설턴트 · 강사 · 작가 | 7년 1,500명+ 컨설팅">
+<meta property="og:url" content="https://ming-card.vercel.app/">
+<meta property="og:image" content="https://ming-card.vercel.app/og-card.png">
+<meta property="og:image:secure_url" content="https://ming-card.vercel.app/og-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="박미희 · 드리밍모먼트 대표 모바일 명함">
+<meta property="profile:first_name" content="미희">
+<meta property="profile:last_name" content="박">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="박미희 | 드리밍모먼트 대표 · 모바일 명함">
+<meta name="twitter:description" content="AI·SNS 마케팅 · 창업 컨설턴트 · 강사 · 작가 | 7년 1,500명+ 컨설팅">
+<meta name="twitter:image" content="https://ming-card.vercel.app/og-card.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&display=swap">
+
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+
+<style>
+  :root{
+    --serif:'Hahmlet','Nanum Myeongjo',serif;
+    --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+
+    /* 기기 다크모드와 관계없이 항상 맑은 화이트 × 클린 네이비 */
+    color-scheme:light;
+    --bg:#FFFFFF;
+    --bg-edge:#EEF2F8;
+    --glow:rgba(30,58,95,.07);
+    --card:#FFFFFF;
+    --chip:#F2F5F9;
+    --ink:#131D2E;
+    --sub:#3E4C61;
+    --muted:#798598;
+    --gold:#1E3A5F;
+    --gold-soft:#9DB6D2;
+    --line:#DCE4EF;
+    --lav:#1E3A5F;
+    --frame:rgba(30,58,95,.22);
+    --cta-top:#1E3A5F;
+    --cta-bot:#162D4C;
+    --accent:30,58,95;
+    --tint:#F2F5F9;
+    --shadow:0 14px 34px rgba(16,32,58,.11);
+    --qr-shadow:0 10px 26px rgba(16,32,58,.11);
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);
+    color-scheme:light;
+    color:var(--ink);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    line-height:1.5;
+  }
+  .stage{
+    min-height:100%;
+    background:
+      radial-gradient(90% 44% at 50% -8%, var(--glow) 0%, rgba(255,255,255,0) 70%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg) 52%, var(--bg-edge) 100%);
+    padding:0;
+  }
+
+  /* ---------- sheet ---------- */
+  .sheet{
+    position:relative;
+    width:100%;
+    max-width:468px;
+    margin:0 auto;
+    padding:38px 26px calc(34px + env(safe-area-inset-bottom));
+    overflow:hidden;
+  }
+  .sheet::before{ /* navy top bar */
+    content:'';position:absolute;left:0;right:0;top:0;height:3px;
+    background:linear-gradient(90deg,var(--gold-soft) 0%,var(--gold) 22%,var(--gold) 78%,var(--gold-soft) 100%);
+  }
+  .frame{
+    position:absolute;inset:13px;
+    border:1px solid var(--frame);
+    pointer-events:none;z-index:2;
+  }
+  .inner{position:relative;z-index:3}
+
+  /* ---------- head ---------- */
+  .wordmark{
+    text-align:center;
+    font-size:10.5px;font-weight:600;letter-spacing:.42em;
+    color:var(--gold);text-indent:.42em;
+  }
+  .rule{display:flex;align-items:center;justify-content:center;gap:11px;margin-top:11px}
+  .rule i{display:block;width:58px;height:1px;background:var(--line)}
+  .rule b{display:block;width:4px;height:4px;background:var(--gold-soft);transform:rotate(45deg)}
+
+  .photo-wrap{position:relative;width:126px;height:126px;margin:24px auto 0}
+  .photo-ring{position:absolute;inset:-8px;border-radius:50%;border:1px solid var(--frame)}
+  .photo{
+    width:126px;height:126px;border-radius:50%;overflow:hidden;
+    border:3px solid var(--card);
+    box-shadow:0 10px 26px rgba(var(--accent),.22);
+    background:#001650;
+  }
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 44%;display:block}
+
+  .name{
+    margin-top:20px;text-align:center;
+    font-family:var(--serif);font-weight:500;
+    font-size:38px;line-height:1.12;letter-spacing:.07em;
+    text-indent:.07em;
+  }
+  .title{
+    margin-top:7px;text-align:center;
+    font-size:12.5px;font-weight:600;letter-spacing:.26em;
+    color:var(--sub);text-indent:.26em;
+  }
+  .div{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:18px}
+  .div i{display:block;width:96px;height:1px;background:var(--line)}
+  .div b{display:block;width:4px;height:4px;background:var(--gold);transform:rotate(45deg)}
+
+  .roles{
+    margin-top:15px;text-align:center;
+    font-size:12.5px;letter-spacing:.02em;color:var(--sub);
+    word-break:keep-all;
+  }
+  .roles em{font-style:normal;color:var(--gold);padding:0 5px}
+  .slogan{
+    margin-top:9px;text-align:center;
+    font-family:var(--serif);font-weight:400;
+    font-size:17.5px;line-height:1.55;letter-spacing:.005em;
+    color:var(--ink);opacity:.95;
+    word-break:keep-all;
+  }
+
+  /* ---------- primary action ---------- */
+  .save{
+    margin-top:22px;width:100%;
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    min-height:54px;padding:0 18px;
+    background:linear-gradient(180deg,var(--cta-top) 0%,var(--cta-bot) 100%);color:#FFFFFF;
+    border:1px solid rgba(255,255,255,.22);border-radius:999px;
+    font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:.02em;
+    box-shadow:0 12px 26px rgba(var(--accent),.30);
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+    transition:transform .12s ease, box-shadow .12s ease;
+    text-decoration:none;
+  }
+  .save:active{transform:translateY(1px) scale(.995);box-shadow:0 6px 16px rgba(var(--accent),.26)}
+  .save svg{flex:0 0 auto}
+  .save .hint{font-size:11px;font-weight:500;letter-spacing:.06em;opacity:.80}
+
+  .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+  .qi{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+    padding:12px 4px 10px;min-height:70px;
+    border:1px solid rgba(var(--accent),.20);border-radius:14px;
+    background:var(--tint);color:var(--ink);text-decoration:none;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .qi:active{background:rgba(var(--accent),.12)}
+  .qi .ico{color:var(--gold);line-height:0}
+  .qi .k{font-size:12px;font-weight:600;letter-spacing:.02em}
+  .qi .s{font-size:9.5px;letter-spacing:.01em;color:var(--muted);white-space:nowrap}
+
+  /* ---------- link rows ---------- */
+  .links{margin-top:20px;border-top:1px solid var(--line)}
+  .lnk{
+    display:flex;align-items:center;gap:12px;
+    padding:13px 2px;border-bottom:1px solid var(--line);
+    text-decoration:none;color:var(--ink);
+    -webkit-tap-highlight-color:transparent;
+  }
+  .lnk:active{background:rgba(var(--accent),.07)}
+  .lnk .k{
+    flex:0 0 66px;font-size:9px;font-weight:700;letter-spacing:.2em;
+    color:var(--gold);text-transform:uppercase;
+  }
+  .lnk .v{flex:1;min-width:0}
+  .lnk .t{display:block;font-size:14px;font-weight:500;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lnk .s{display:block;font-size:10.5px;color:var(--muted);letter-spacing:.01em;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lnk .ar{flex:0 0 auto;color:var(--gold);opacity:.85;line-height:0}
+
+  /* ---------- sections ---------- */
+  .sec{margin-top:30px}
+  .eyebrow{font-size:9px;font-weight:700;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
+  .sec h2{
+    margin-top:5px;font-family:var(--serif);font-weight:500;
+    font-size:18px;letter-spacing:.03em;color:var(--ink);
+  }
+
+  /* track record */
+  .stats{display:flex;align-items:stretch;margin-top:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stat{flex:1;padding:13px 0 12px;text-align:center}
+  .stat + .stat{border-left:1px solid var(--line)}
+  .stat b{
+    display:block;font-family:var(--serif);font-weight:500;
+    font-size:25px;line-height:1.1;letter-spacing:.02em;color:var(--ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .stat b em{font-style:normal;font-size:14px;color:var(--gold);margin-left:1px}
+  .stat span{display:block;margin-top:4px;font-size:10.5px;line-height:1.4;color:var(--muted);letter-spacing:.01em;word-break:keep-all}
+  .facts{list-style:none;margin-top:12px}
+  .facts li{
+    position:relative;padding-left:15px;margin-top:7px;
+    font-size:13px;line-height:1.55;color:var(--sub);word-break:keep-all;
+  }
+  .facts li::before{
+    content:'';position:absolute;left:1px;top:8px;
+    width:5px;height:5px;background:var(--gold-soft);transform:rotate(45deg);
+  }
+  .facts li b{font-weight:600;color:var(--ink)}
+
+  /* lecture fields */
+  .fields{list-style:none;margin-top:13px;border-top:1px solid var(--line)}
+  .fields li{
+    display:flex;gap:12px;align-items:baseline;
+    padding:11px 0;border-bottom:1px solid var(--line);
+  }
+  .fields .n{
+    flex:0 0 20px;font-family:var(--serif);font-size:11.5px;font-weight:500;
+    color:var(--gold);letter-spacing:.02em;font-variant-numeric:tabular-nums;
+  }
+  .fields .f{flex:1;min-width:0;font-size:13.5px;font-weight:500;line-height:1.45;letter-spacing:.005em;word-break:keep-all}
+  .fields .f span{color:var(--muted);font-weight:400}
+
+  /* ---------- qr ---------- */
+  .qr{margin-top:32px;text-align:center}
+  .qrbox{
+    display:inline-block;margin-top:14px;padding:12px;
+    background:#fff;border:1px solid rgba(24,24,27,.06);border-radius:13px;
+    box-shadow:var(--qr-shadow);
+  }
+  .qrbox img{width:198px;height:198px;display:block;image-rendering:pixelated}
+  .qrcap{margin-top:12px;font-size:10.5px;font-weight:600;letter-spacing:.18em;color:var(--sub);text-indent:.18em}
+  .qrurl{margin-top:4px;font-size:11px;letter-spacing:.12em;color:var(--gold);text-indent:.12em;
+    user-select:all;-webkit-user-select:all}
+  .copy{
+    margin-top:15px;display:inline-flex;align-items:center;gap:7px;
+    min-height:44px;padding:0 20px;
+    border:1px solid rgba(var(--accent),.30);border-radius:999px;
+    background:var(--tint);color:var(--ink);
+    font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.02em;
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+  }
+  .copy:active{background:rgba(var(--accent),.12)}
+  .copy.done{border-color:var(--gold);color:var(--gold)}
+  .linkout{
+    display:none;margin:12px auto 0;max-width:100%;
+    padding:9px 12px;border:1px dashed var(--line);border-radius:10px;
+    background:var(--tint);
+    font-size:12px;color:var(--sub);
+    user-select:all;-webkit-user-select:all;word-break:break-all;
+  }
+  .linkout.on{display:block}
+
+  /* 메일 주소 (메일앱이 없을 때 주소를 보여줍니다) */
+  .mailout{
+    display:none;margin-top:8px;
+    padding:11px 12px;border:1px dashed var(--line);border-radius:12px;
+    background:var(--tint);
+    text-align:center;
+    font-size:12.5px;font-weight:600;letter-spacing:.01em;color:var(--ink);
+    user-select:all;-webkit-user-select:all;word-break:break-all;
+  }
+  .mailout.on{display:block}
+  .mailout span{display:block;margin-top:3px;font-size:10.5px;font-weight:400;color:var(--muted);letter-spacing:.01em}
+
+  /* ---------- foot ---------- */
+  .foot{
+    margin-top:30px;padding-top:14px;border-top:1px solid var(--line);
+    text-align:center;
+    font-size:9.5px;letter-spacing:.26em;color:var(--muted);text-indent:.26em;
+    line-height:1.9;
+  }
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));
+    transform:translate(-50%,14px);
+    max-width:calc(100% - 40px);
+    padding:11px 18px;border-radius:999px;
+    background:rgba(24,24,28,.94);color:#FFFFFF;
+    font-size:12.5px;font-weight:500;letter-spacing:.01em;line-height:1.4;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:opacity .22s ease, transform .22s ease;
+    z-index:50;text-align:center;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- wide screens ---------- */
+  @media (min-width:640px){
+    .stage{padding:44px 22px 60px;display:flex;justify-content:center;align-items:flex-start}
+    .sheet{
+      padding:46px 40px 40px;
+      background:var(--bg);
+      border:1px solid var(--line);
+      border-radius:16px;
+      box-shadow:0 30px 70px var(--shadow);
+    }
+    .frame{inset:16px;border-radius:6px}
+    .sheet::before{border-radius:16px 16px 0 0}
+    .name{font-size:44px}
+    .photo-wrap,.photo{width:142px;height:142px}
+    .qrbox img{width:198px;height:198px}
+  }
+  @media (max-width:359px){
+    .sheet{padding-left:20px;padding-right:20px}
+    .name{font-size:34px}
+    .qi .k{font-size:11.5px}
+    .qi .s{font-size:9px}
+    .lnk .k{flex-basis:58px;letter-spacing:.14em}
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <main class="sheet">
+    <div class="frame"></div>
+    <div class="inner">
+
+      <div class="wordmark">DREAMING MOMENT</div>
+      <div class="rule"><i></i><b></b><i></i></div>
+
+      <div class="photo-wrap">
+        <div class="photo-ring"></div>
+        <div class="photo"><img src="photo.jpg" alt="박미희 프로필 사진" width="1000" height="1000"></div>
+      </div>
+
+      <h1 class="name">박미희</h1>
+      <div class="title">드리밍모먼트 대표</div>
+
+      <div class="div"><i></i><b></b><i></i></div>
+
+      <p class="roles">AI·SNS 마케팅<em>·</em>창업 컨설턴트<em>·</em>강사<em>·</em>작가</p>
+      <p class="slogan">검색을 넘어, AI가 선택하는 브랜드로.</p>
+
+      <a class="save" id="saveBtn" href="parkmihee.vcf" type="text/vcard" aria-label="연락처를 휴대폰에 저장">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/>
+        </svg>
+        연락처 저장
+        <span class="hint">.vcf</span>
+      </a>
+
+      <div class="quick">
+        <a class="qi" href="https://pf.kakao.com/_NxmxmeX/chat">
+          <span class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.4c0 4.1-3.9 7.4-8.7 7.4-.9 0-1.8-.1-2.6-.3L5.3 20l1.1-3.2C4.7 15.5 3.6 13.6 3.6 11.4 3.6 7.3 7.5 4 12.3 4S21 7.3 21 11.4z"/></svg></span>
+          <span class="k">카카오톡</span>
+          <span class="s">1:1 문의</span>
+        </a>
+        <a class="qi" href="tel:01057584653">
+          <span class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.8h3l1.5 4-2 1.4a12 12 0 0 0 5.7 5.7l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 6a2 2 0 0 1 2-2.2z"/></svg></span>
+          <span class="k">전화</span>
+          <span class="s">010-5758-4653</span>
+        </a>
+        <a class="qi" id="mailBtn" href="mailto:daldamingstore@gmail.com">
+          <span class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.6 7.2 12 13l8.4-5.8"/></svg></span>
+          <span class="k">이메일</span>
+          <span class="s">주소 확인·복사</span>
+        </a>
+      </div>
+      <div class="mailout" id="mailOut">daldamingstore@gmail.com<span>길게 눌러 복사한 뒤 메일앱에 붙여넣으세요</span></div>
+
+      <div class="links">
+        <a class="lnk" href="https://www.instagram.com/ming_dreaming/">
+          <span class="k">Instagram</span>
+          <span class="v"><span class="t">@ming_dreaming</span><span class="s">AI·마케팅 콘텐츠 · 밍드리밍</span></span>
+          <span class="ar"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lnk" href="https://blog.naver.com/ming_dreaming">
+          <span class="k">Blog</span>
+          <span class="v"><span class="t">ming_dreaming</span><span class="s">네이버 블로그 · 창업·마케팅 글</span></span>
+          <span class="ar"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lnk" href="https://litt.ly/mingdreaming">
+          <span class="k">Link</span>
+          <span class="v"><span class="t">리틀리 · 전자책</span><span class="s">litt.ly/mingdreaming</span></span>
+          <span class="ar"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+
+      <section class="sec">
+        <div class="eyebrow">Track Record</div>
+        <h2>핵심 이력</h2>
+        <div class="stats">
+          <div class="stat"><b>7년</b><span>소상공인·창업자<br>컨설팅</span></div>
+          <div class="stat"><b>1,500<em>명+</em></b><span>누적 컨설팅·교육<br>함께한 대표님</span></div>
+        </div>
+        <ul class="facts">
+          <li>저서 <b>『인스타그램 마케팅 밀착과외』</b></li>
+          <li>계명대 글로벌창업대학원 <b>벤처창업학 석사과정 재학</b></li>
+        </ul>
+      </section>
+
+      <section class="sec">
+        <div class="eyebrow">Lecture &amp; Consulting</div>
+        <h2>주요 강의 · 컨설팅 분야</h2>
+        <ol class="fields">
+          <li><span class="n">01</span><span class="f">AI 기반 창업 기획 <span>·</span> 비즈니스 모델 설계</span></li>
+          <li><span class="n">02</span><span class="f">생성형 AI 실무 <span>·</span> 콘텐츠 제작</span></li>
+          <li><span class="n">03</span><span class="f">인스타그램 <span>·</span> 블로그 마케팅 &amp; 브랜딩</span></li>
+          <li><span class="n">04</span><span class="f">1인 기업 <span>·</span> 소상공인 수익화 퍼널</span></li>
+          <li><span class="n">05</span><span class="f">청소년 기업가정신 <span>·</span> 커리어 패스 특강</span></li>
+        </ol>
+      </section>
+
+      <section class="qr">
+        <div class="eyebrow">Share</div>
+        <h2 style="margin-top:5px">명함 공유</h2>
+        <div class="qrbox"><img src="qr.png" alt="명함 링크 QR 코드" width="528" height="528"></div>
+        <div class="qrcap">QR 스캔 · 이 명함 열기</div>
+        <div class="qrurl">ming-card.vercel.app</div>
+        <div>
+          <button class="copy" id="copyBtn" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 6.5V5.5A1.5 1.5 0 0 0 13.5 4h-8A1.5 1.5 0 0 0 4 5.5v8A1.5 1.5 0 0 0 5.5 15h1"/></svg>
+            <span id="copyLabel">명함 링크 복사</span>
+          </button>
+        </div>
+        <div class="linkout" id="linkOut">https://ming-card.vercel.app</div>
+      </section>
+
+      <div class="foot">
+        DREAMING MOMENT<br>AI · SNS · 창업 마케팅 파트너
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var CARD_URL = 'https://ming-card.vercel.app';
+
+  var saveBtn = document.getElementById('saveBtn');
+  var copyBtn = document.getElementById('copyBtn');
+  var copyLabel = document.getElementById('copyLabel');
+  var linkOut = document.getElementById('linkOut');
+  var mailBtn = document.getElementById('mailBtn');
+  var mailOut = document.getElementById('mailOut');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('on'); }, 2800);
+  }
+
+  /* ---------- 연락처(vCard): 실제 파일을 열어 저장 ---------- */
+  saveBtn.addEventListener('click', function () {
+    toast('연락처 파일이 열리면 “연락처에 추가”를 눌러 주세요.');
+  });
+
+  /* ---------- 링크 복사 ---------- */
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.left = '0';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  /* 메일: 브라우저에서는 mailto 가 열리고, 열리지 않는 화면을 위해 주소도 함께 보여 줍니다 */
+  mailBtn.addEventListener('click', function () {
+    mailOut.classList.add('on');
+    toast('메일 주소를 길게 눌러 복사할 수 있어요.');
+  }, true);
+
+  copyBtn.addEventListener('click', function () {
+    var done = function () {
+      copyBtn.classList.add('done');
+      copyLabel.textContent = '복사 완료';
+      linkOut.classList.remove('on');
+      toast('명함 링크를 복사했어요.');
+      setTimeout(function () {
+        copyBtn.classList.remove('done');
+        copyLabel.textContent = '명함 링크 복사';
+      }, 2600);
+    };
+    var fail = function () {
+      linkOut.classList.add('on');
+      try { linkOut.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {}
+      toast('아래 링크를 길게 눌러 복사해 주세요.');
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(CARD_URL).then(done, function () {
+        if (legacyCopy(CARD_URL)) done(); else fail();
+      });
+    } else {
+      if (legacyCopy(CARD_URL)) done(); else fail();
+    }
+  });
+})();
+</script>
+</body>
+</html>
