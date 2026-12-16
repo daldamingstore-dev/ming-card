@@ -232,6 +232,42 @@
   }
   .facts li b{font-weight:600;color:var(--ink)}
 
+  /* book card */
+  .book{
+    display:flex;align-items:center;gap:14px;
+    margin-top:14px;padding:13px 14px;
+    border:1px solid var(--line);border-radius:14px;
+    background:linear-gradient(180deg,#FFFFFF 0%,var(--tint) 100%);
+    text-decoration:none;color:var(--ink);
+    -webkit-tap-highlight-color:transparent;
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .book:active{border-color:rgba(var(--accent),.34);box-shadow:0 6px 16px rgba(16,32,58,.08)}
+  .book .bc{
+    flex:0 0 58px;width:58px;height:87px;object-fit:cover;display:block;
+    border-radius:3px;background:#0F1E3D;
+    box-shadow:0 5px 12px rgba(16,32,58,.22), 0 0 0 1px rgba(16,32,58,.06);
+  }
+  .book .bm{flex:1;min-width:0}
+  .book .bk{
+    display:block;font-size:8.5px;font-weight:700;letter-spacing:.26em;
+    color:var(--gold);text-transform:uppercase;
+  }
+  .book .bt{
+    display:block;margin-top:3px;
+    font-family:var(--serif);font-size:15px;font-weight:600;line-height:1.35;
+    letter-spacing:.005em;color:var(--ink);word-break:keep-all;
+  }
+  .book .bs{display:block;margin-top:3px;font-size:10.5px;color:var(--muted);letter-spacing:.01em}
+  .book .bp{
+    display:inline-flex;align-items:center;gap:4px;margin-top:8px;
+    padding:4px 10px 4px 11px;border:1px solid rgba(var(--accent),.26);border-radius:999px;
+    background:rgba(255,255,255,.8);
+    font-size:10.5px;font-weight:600;letter-spacing:.02em;color:var(--gold);
+    white-space:nowrap;
+  }
+  .book .bp svg{flex:0 0 auto;opacity:.9}
+
   /* lecture fields */
   .fields{list-style:none;margin-top:13px;border-top:1px solid var(--line)}
   .fields li{
@@ -408,8 +444,18 @@
           <div class="stat"><b>7년</b><span>소상공인·창업자<br>컨설팅</span></div>
           <div class="stat"><b>1,500<em>명+</em></b><span>누적 컨설팅·교육<br>함께한 대표님</span></div>
         </div>
+        <a class="book" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=344816146" target="_blank" rel="noopener" aria-label="저서 『인스타그램 마케팅 밀착과외』 — 알라딘에서 보기">
+          <img class="bc" src="book-cover.jpg" alt="『인스타그램 마케팅 밀착과외』 책 표지" width="480" height="717" loading="lazy" decoding="async">
+          <span class="bm">
+            <span class="bk">저서 · Author</span>
+            <span class="bt">인스타그램 마케팅 밀착과외</span>
+            <span class="bs">박미희 지음 · 작가와</span>
+            <span class="bp">알라딘에서 보기
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </span>
+          </span>
+        </a>
         <ul class="facts">
-          <li>저서 <b>『인스타그램 마케팅 밀착과외』</b></li>
           <li>계명대 글로벌창업대학원 <b>벤처창업학 석사과정 재학</b></li>
         </ul>
       </section>
