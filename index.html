@@ -267,6 +267,33 @@
     white-space:nowrap;
   }
   .book .bp svg{flex:0 0 auto;opacity:.9}
+  .book .bc.app{
+    flex:0 0 58px;width:58px;height:58px;align-self:center;
+    border-radius:14px;object-fit:cover;
+    box-shadow:0 5px 12px rgba(16,32,58,.20), 0 0 0 1px rgba(16,32,58,.05);
+  }
+
+  /* reviews */
+  .revs{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:8px}
+  .rev{
+    position:relative;padding:12px 15px 11px 18px;
+    border:1px solid var(--line);border-radius:14px;
+    background:linear-gradient(180deg,#FFFFFF 0%,var(--tint) 100%);
+  }
+  .rev::before{content:'';position:absolute;left:0;top:13px;bottom:13px;width:3px;
+    border-radius:0 3px 3px 0;background:var(--gold-soft)}
+  .rev .qt{margin:0;font-family:var(--serif);font-weight:500;font-size:14.5px;line-height:1.55;
+    letter-spacing:.005em;color:var(--ink);word-break:keep-all}
+  .rev .qt::before{content:'\201C';color:var(--gold-soft);margin-right:2px;font-weight:700}
+  .rev .qt::after{content:'\201D';color:var(--gold-soft);margin-left:2px;font-weight:700}
+  .rev .src{display:block;margin-top:5px;font-size:10.5px;color:var(--muted);letter-spacing:.015em}
+  .rev.proof{background:linear-gradient(180deg,#F6F9FD 0%,#E9F0F8 100%);
+    border-color:rgba(var(--accent),.22)}
+  .rev.proof::before{background:var(--gold)}
+  .rev.proof .when{display:block;font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--gold)}
+  .rev.proof .qt{margin-top:4px}
+  .rev.proof .qt::before,.rev.proof .qt::after{content:none}
+  .rev.proof .qt b{color:var(--gold);font-weight:700}
 
   /* lecture fields */
   .fields{list-style:none;margin-top:13px;border-top:1px solid var(--line)}
@@ -455,6 +482,28 @@
             </span>
           </span>
         </a>
+        <a class="book" href="https://litt.ly/mingdreaming/sale/4TH29YQ" target="_blank" rel="noopener" aria-label="『1인 대표 AI 비서 실전 워크북』 (전자책) — 리틀리에서 보기">
+          <img class="bc" src="ebook-cover.png" alt="『1인 대표 AI 비서 실전 워크북』 (전자책) 표지" width="480" height="678" loading="lazy" decoding="async">
+          <span class="bm">
+            <span class="bk">저서 · E-BOOK</span>
+            <span class="bt">『1인 대표 AI 비서 실전 워크북』 (전자책)</span>
+            <span class="bs">박미희 지음 · 109쪽 실전 워크북</span>
+            <span class="bp">리틀리에서 보기
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </span>
+          </span>
+        </a>
+        <a class="book" href="https://milchak-marketer.vercel.app" target="_blank" rel="noopener" aria-label="마케팅 앱 「밀착마케터」 — 앱 열어보기">
+          <img class="bc app" src="app-icon.png" alt="밀착마케터 앱 아이콘" width="232" height="232" loading="lazy" decoding="async">
+          <span class="bm">
+            <span class="bk">App · 앱</span>
+            <span class="bt">마케팅 앱 「밀착마케터」</span>
+            <span class="bs">박미희 개발·운영 · AI 마케팅 진단·콘텐츠 코치</span>
+            <span class="bp">앱 열어보기
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </span>
+          </span>
+        </a>
         <ul class="facts">
           <li>계명대 글로벌창업대학원 <b>벤처창업학 석사과정 재학</b></li>
         </ul>
@@ -470,6 +519,30 @@
           <li><span class="n">04</span><span class="f">1인 기업 <span>·</span> 소상공인 수익화 퍼널</span></li>
           <li><span class="n">05</span><span class="f">청소년 기업가정신 <span>·</span> 커리어 패스 특강</span></li>
         </ol>
+      </section>
+
+      <section class="sec">
+        <div class="eyebrow">Reviews</div>
+        <h2>실제 반응</h2>
+        <ul class="revs">
+          <li class="rev">
+            <p class="qt">외계어처럼 들리던 게 실전 용기로 바뀌었다</p>
+            <span class="src">경주 DMO(HICO) 특강 블로그 후기</span>
+          </li>
+          <li class="rev">
+            <p class="qt">귀에 쏙쏙, 눈으로 호강하는 수업시간입니다</p>
+            <span class="src">경주 특강 수강생 공개 댓글</span>
+          </li>
+          <li class="rev">
+            <p class="qt">8월 밀착과외 후 11월 1만 팔로워 달성·협업 제안 성사</p>
+            <span class="src">1:1 밀착과외 공개 후기</span>
+          </li>
+          <li class="rev proof">
+            <span class="when">2026.12 · 대구농마고 1학년</span>
+            <p class="qt">기업가정신 창업 4차시<br><b>만족도 전 문항 5점 ‘매우 만족’</b></p>
+            <span class="src">대구농업마이스터고 현장 만족도 조사</span>
+          </li>
+        </ul>
       </section>
 
       <section class="qr">
