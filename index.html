@@ -231,6 +231,7 @@
     width:5px;height:5px;background:var(--gold-soft);transform:rotate(45deg);
   }
   .facts li b{font-weight:600;color:var(--ink)}
+  .nw{white-space:nowrap}
 
   /* book card */
   .book{
@@ -320,6 +321,32 @@
   }
   .fields .f{flex:1;min-width:0;font-size:13.5px;font-weight:500;line-height:1.45;letter-spacing:.005em;word-break:keep-all}
   .fields .f span{color:var(--muted);font-weight:400}
+
+  /* career · lecture history (timeline rows) */
+  .tl{list-style:none;margin-top:11px}
+  .tl li{display:flex;gap:11px;align-items:baseline;padding:8px 0}
+  .tl.lines{margin-top:13px;border-top:1px solid var(--line)}
+  .tl.lines li{padding:10px 0;border-bottom:1px solid var(--line)}
+  .tl .d{
+    flex:0 0 72px;font-size:9.5px;font-weight:600;letter-spacing:.01em;
+    color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap;
+  }
+  .tl .b{flex:1;min-width:0}
+  .tl .o{
+    display:block;font-size:12px;font-weight:600;line-height:1.4;
+    letter-spacing:.005em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .tl .c{
+    display:block;margin-top:2px;font-size:10.4px;line-height:1.5;
+    letter-spacing:.005em;color:var(--muted);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .tlnote{
+    margin-top:10px;font-size:10.8px;line-height:1.5;
+    letter-spacing:.005em;color:var(--muted);word-break:keep-all;
+  }
+  .tlnote b{font-weight:600;color:var(--gold);margin-right:5px}
 
   /* ---------- qr ---------- */
   .qr{margin-top:32px;text-align:center}
@@ -484,6 +511,11 @@
           <div class="stat"><b>7년</b><span>소상공인·창업자<br>컨설팅</span></div>
           <div class="stat"><b>1,500<em>명+</em></b><span>누적 컨설팅·교육<br>함께한 대표님</span></div>
         </div>
+        <ul class="tl">
+          <li><span class="d">2020.06~현재</span><span class="b"><span class="o">드리밍모먼트</span><span class="c">대표 · AI·SNS 교육 및 컨설팅</span></span></li>
+          <li><span class="d">2021.08~현재</span><span class="b"><span class="o">대학·기관·학교 출강</span><span class="c">창업·AI·SNS 실무 특강 및 멘토링</span></span></li>
+          <li><span class="d">2020~현재</span><span class="b"><span class="o">1:1 맞춤형 컨설팅</span><span class="c">소상공인·창업자·브랜드 밀착 코칭</span></span></li>
+        </ul>
         <a class="book" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=344816146" target="_blank" rel="noopener" aria-label="저서 『인스타그램 마케팅 밀착과외』 — 알라딘에서 보기">
           <img class="bc" src="book-cover.jpg" alt="『인스타그램 마케팅 밀착과외』 책 표지" width="480" height="717" loading="lazy" decoding="async">
           <span class="bm">
@@ -519,6 +551,7 @@
         </a>
         <ul class="facts">
           <li>계명대 글로벌창업대학원 <b>벤처창업학 석사과정 재학</b></li>
+          <li><b>자격 1급 3종</b> SNS마케팅전문가<span class="nw"> · AI프로젝트지도사</span><span class="nw"> · 장애인인식개선지도사</span></li>
         </ul>
       </section>
 
@@ -532,6 +565,26 @@
           <li><span class="n">04</span><span class="f">1인 기업 <span>·</span> 소상공인 수익화 퍼널</span></li>
           <li><span class="n">05</span><span class="f">청소년 기업가정신 <span>·</span> 커리어 패스 특강</span></li>
         </ol>
+      </section>
+
+      <section class="sec">
+        <div class="eyebrow">Lecture History</div>
+        <h2>주요 출강 · 기관 이력</h2>
+        <ul class="tl lines">
+          <li><span class="d">2026.12</span><span class="b"><span class="o">대구농업마이스터고등학교</span><span class="c">1학년 기업가정신과 창업 특강 4차시</span></span></li>
+          <li><span class="d">2026.11</span><span class="b"><span class="o">대구 조일고등학교</span><span class="c">취업마인드 함양 위탁교육 3차시</span></span></li>
+          <li><span class="d">2026.11</span><span class="b"><span class="o">안동상공회의소·경북북부지식재산센터</span><span class="c">경상북도 IP 멘토링 DAY · SNS 홍보·스마트스토어 멘토링</span></span></li>
+          <li><span class="d">2026.10</span><span class="b"><span class="o">경주화백컨벤션뷰로</span><span class="c">AI 활용 인스타그램 컨설팅 4차시</span></span></li>
+          <li><span class="d">2026.09</span><span class="b"><span class="o">구미대학교</span><span class="c">AI 푸드 브랜드 마케팅·릴스 콘텐츠 교육</span></span></li>
+          <li><span class="d">2026.07</span><span class="b"><span class="o">경주화백컨벤션센터(HICO)</span><span class="c">고객을 부르는 AI 콘텐츠 글쓰기 전략</span></span></li>
+          <li><span class="d">2026.04</span><span class="b"><span class="o">대경대학교</span><span class="c">AI 활용 인스타그램 마케팅 전략 특강</span></span></li>
+          <li><span class="d">2025.09</span><span class="b"><span class="o">제주콘텐츠진흥원·제주콘텐츠코리아랩</span><span class="c">인스타그램 비즈니스 SNS 마케팅 5차시</span></span></li>
+          <li><span class="d">2024.12</span><span class="b"><span class="o">이유 사회적 협동조합·노사발전재단 부산중장년내일센터</span><span class="c">2024 미디어산업 부산형 일자리 밋업 · SNS 마케팅·브랜딩 강연</span></span></li>
+          <li><span class="d">2024.10~11</span><span class="b"><span class="o">동국대학교</span><span class="c">경주 DMO 관광상품개발 협업프로젝트 컨설팅</span></span></li>
+          <li><span class="d">2023.10</span><span class="b"><span class="o">경북창조경제혁신센터</span><span class="c">경북 IP 디딤돌·창업클럽 강연 및 멘토링 DAY</span></span></li>
+          <li><span class="d">2021.12</span><span class="b"><span class="o">서울특별시 시의원 대상</span><span class="c">개별 브랜딩 활성화 교육 기획·운영</span></span></li>
+        </ul>
+        <p class="tlnote"><b>그 외</b> 충주농업기술센터 · 대전중앙로 상인회 등</p>
       </section>
 
       <section class="sec">
@@ -553,7 +606,7 @@
           </li>
           <li class="rev proof">
             <span class="when">2026.12 · 대구농마고 1학년<br>AI 기반 기업가정신·창업 기획 4차시</span>
-            <p class="qt"><b>만족도 전 문항 5점 ‘매우 만족’</b></p>
+            <p class="qt"><b>만족도 전 문항 만점</b></p>
             <span class="src">대구농업마이스터고 현장 만족도 조사</span>
           </li>
         </ul>
