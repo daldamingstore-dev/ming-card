@@ -259,6 +259,7 @@
     letter-spacing:.005em;color:var(--ink);word-break:keep-all;
   }
   .book .bs{display:block;margin-top:3px;font-size:10.5px;color:var(--muted);letter-spacing:.01em}
+  .book .bt .nb{white-space:nowrap}
   .book .bp{
     display:inline-flex;align-items:center;gap:4px;margin-top:8px;
     padding:4px 10px 4px 11px;border:1px solid rgba(var(--accent),.26);border-radius:999px;
@@ -294,6 +295,18 @@
   .rev.proof .qt{margin-top:4px}
   .rev.proof .qt::before,.rev.proof .qt::after{content:none}
   .rev.proof .qt b{color:var(--gold);font-weight:700}
+  /* 대표 공개 후기 — 네이비 강조 카드 */
+  .rev.hero{
+    background:linear-gradient(135deg,#1E3A5F 0%,#162D4C 100%);
+    border-color:#162D4C;
+    box-shadow:0 10px 22px rgba(16,32,58,.20);
+  }
+  .rev.hero::before{display:none}
+  .rev.hero .qt{color:#FFFFFF;font-weight:600;font-size:15px;line-height:1.5}
+  .rev.hero .qt::before,.rev.hero .qt::after{color:#9DB6D2}
+  .rev.hero .when{display:block;margin-top:7px;font-size:9.5px;font-weight:700;
+    letter-spacing:.12em;color:#9DB6D2}
+  .rev.hero .src{margin-top:3px;color:rgba(255,255,255,.72)}
 
   /* lecture fields */
   .fields{list-style:none;margin-top:13px;border-top:1px solid var(--line)}
@@ -459,7 +472,7 @@
         </a>
         <a class="lnk" href="https://litt.ly/mingdreaming">
           <span class="k">Link</span>
-          <span class="v"><span class="t">리틀리 · 전자책</span><span class="s">litt.ly/mingdreaming</span></span>
+          <span class="v"><span class="t">리틀리 · E-BOOK</span><span class="s">litt.ly/mingdreaming</span></span>
           <span class="ar"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
         </a>
       </div>
@@ -482,11 +495,11 @@
             </span>
           </span>
         </a>
-        <a class="book" href="https://litt.ly/mingdreaming/sale/4TH29YQ" target="_blank" rel="noopener" aria-label="『1인 대표 AI 비서 실전 워크북』 (전자책) — 리틀리에서 보기">
-          <img class="bc" src="ebook-cover.png" alt="『1인 대표 AI 비서 실전 워크북』 (전자책) 표지" width="480" height="678" loading="lazy" decoding="async">
+        <a class="book" href="https://litt.ly/mingdreaming/sale/4TH29YQ" target="_blank" rel="noopener" aria-label="『1인 대표 AI 비서 실전 워크북』 (E-BOOK) — 리틀리에서 보기">
+          <img class="bc" src="ebook-cover.png" alt="『1인 대표 AI 비서 실전 워크북』 (E-BOOK) 표지" width="480" height="678" loading="lazy" decoding="async">
           <span class="bm">
             <span class="bk">저서 · E-BOOK</span>
-            <span class="bt">『1인 대표 AI 비서 실전 워크북』 (전자책)</span>
+            <span class="bt">『1인 대표 AI 비서 실전 워크북』 <span class="nb">(E-BOOK)</span></span>
             <span class="bs">박미희 지음 · 109쪽 실전 워크북</span>
             <span class="bp">리틀리에서 보기
               <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
@@ -525,21 +538,22 @@
         <div class="eyebrow">Reviews</div>
         <h2>실제 반응</h2>
         <ul class="revs">
-          <li class="rev">
-            <p class="qt">외계어처럼 들리던 게 실전 용기로 바뀌었다</p>
-            <span class="src">경주 DMO(HICO) 특강 블로그 후기</span>
-          </li>
-          <li class="rev">
-            <p class="qt">귀에 쏙쏙, 눈으로 호강하는 수업시간입니다</p>
-            <span class="src">경주 특강 수강생 공개 댓글</span>
-          </li>
-          <li class="rev">
-            <p class="qt">8월 밀착과외 후 11월 1만 팔로워 달성·협업 제안 성사</p>
+          <li class="rev hero">
+            <p class="qt">밀착과외 후 3개월 만에 1만 팔로워 달성 · 첫 협업 제안 성사</p>
+            <span class="when">8월 과외 후 11월 1만 달성</span>
             <span class="src">1:1 밀착과외 공개 후기</span>
           </li>
+          <li class="rev">
+            <p class="qt">팔로워 2,500명 → 1만 명 달성</p>
+            <span class="src">밀착과외 수강생 공개 성과</span>
+          </li>
+          <li class="rev">
+            <p class="qt">외계어처럼 들리던 게 실전 용기로 바뀌었다</p>
+            <span class="src">경주 DMO(HICO) AI 콘텐츠 제작·블로그 특강 후기</span>
+          </li>
           <li class="rev proof">
-            <span class="when">2026.12 · 대구농마고 1학년</span>
-            <p class="qt">기업가정신 창업 4차시<br><b>만족도 전 문항 5점 ‘매우 만족’</b></p>
+            <span class="when">2026.12 · 대구농마고 1학년<br>AI 기반 기업가정신·창업 기획 4차시</span>
+            <p class="qt"><b>만족도 전 문항 5점 ‘매우 만족’</b></p>
             <span class="src">대구농업마이스터고 현장 만족도 조사</span>
           </li>
         </ul>
