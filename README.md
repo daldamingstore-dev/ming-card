@@ -3,6 +3,7 @@
 정적 웹 명함 (HTML/CSS 단일 페이지). Vercel 배포용.
 
 - `index.html` — 명함 페이지
+- `book/index.html` — 『AI 비서 밀착과외』 독자 업데이트 페이지 (`/book`, QR 고정 주소 · `?from=front|p1|p3|p4|index`)
 - `og-card.png` — 카카오톡/SNS 링크 미리보기 이미지 (1200×630)
 - `photo.jpg` — 프로필 사진
 - `qr.png` — 명함 링크 QR
