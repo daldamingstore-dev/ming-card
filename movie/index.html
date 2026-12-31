@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FAF8F2">
+
+<title>2027 MY LIFE, MY MOVIE | 사진 한 장으로 만드는 영화 같은 나의 순간</title>
+<meta name="description" content="얼굴이 선명한 내 사진 1장을 ChatGPT에 첨부하고, 2027 MY LIFE, MY MOVIE 프롬프트 5종을 원클릭으로 복사해 붙여 넣으면 영화 같은 화보가 완성됩니다. 샴페인·벚꽃·비 오는 도시·파리·커피까지 — 밍드리밍(@ming_dreaming).">
+<link rel="canonical" href="https://ming-card.vercel.app/movie">
+
+<!-- 카카오톡·SNS 링크 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="밍드리밍 · Dreaming Moment">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 MY LIFE, MY MOVIE — 사진 한 장으로 만드는 영화 같은 나의 순간">
+<meta property="og:description" content="얼굴이 선명한 사진 1장만 있으면 OK. ChatGPT에 붙여 넣기만 하면 되는 영화 같은 화보 프롬프트 5종을 원클릭으로 복사하세요.">
+<meta property="og:url" content="https://ming-card.vercel.app/movie">
+<meta property="og:image" content="https://ming-card.vercel.app/movie/assets/og.jpg">
+<meta property="og:image:secure_url" content="https://ming-card.vercel.app/movie/assets/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 MY NEXT CHAPTER — 샴페인을 들고 골드 컨페티 속에서 뒤돌아 웃는 화보">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 MY LIFE, MY MOVIE — 사진 한 장으로 만드는 영화 같은 나의 순간">
+<meta name="twitter:description" content="영화 같은 화보 프롬프트 5종을 원클릭으로 복사해 ChatGPT에 붙여 넣으세요.">
+<meta name="twitter:image" content="https://ming-card.vercel.app/movie/assets/og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Hahmlet:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<style>
+  :root{
+    /* 2027 MY LIFE, MY MOVIE — 아이보리 화이트 · 소프트 세이지 · 차콜 */
+    color-scheme:light;
+    --paper:#FAF8F2;
+    --card:#FFFFFF;
+    --ink:#26282A;
+    --body:#3C403F;
+    --muted:#6E6D66;
+    --faint:#9A988E;
+    --sage:#9CAE96;
+    --sage-d:#5C7257;
+    --sage-l:#C7D2C0;
+    --sage-bg:#EDF0E7;
+    --hair:#D9D5C7;
+    --hair-2:#E6E2D6;
+    --display:'Cormorant Garamond','Hahmlet','Nanum Myeongjo',serif;
+    --serif:'Hahmlet','Nanum Myeongjo',serif;
+    --sans:'Pretendard','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    --shadow:0 12px 30px rgba(38,40,42,.07);
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:15px;
+    line-height:1.6;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--sage-d);outline-offset:3px;border-radius:10px}
+  img{max-width:100%}
+  .wrap{width:100%;max-width:600px;margin:0 auto;padding:0 20px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative}
+  .hero-media{max-width:600px;margin:0 auto;overflow:hidden;background:var(--sage-bg)}
+  .hero-media img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+  .hero-copy{padding-top:28px}
+  .eyebrow{font-size:10.5px;font-weight:700;letter-spacing:.26em;color:var(--sage-d);line-height:1.5}
+  .hero h1{
+    margin-top:12px;
+    font-family:var(--display);
+    font-weight:600;
+    font-size:clamp(40px,11.6vw,56px);
+    line-height:1.02;
+    letter-spacing:.005em;
+    color:var(--ink);
+    text-wrap:balance;
+  }
+  .hero .en-sub{
+    margin-top:13px;
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:.24em;
+    color:var(--muted);
+    line-height:1.6;
+  }
+  .hero .rule{display:block;width:44px;height:1px;background:var(--sage);margin:18px 0 16px}
+  .hero .tagline{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(18px,4.9vw,22px);
+    line-height:1.55;
+    letter-spacing:-.015em;
+    color:var(--ink);
+  }
+
+  /* ---------- how to use ---------- */
+  .howto{margin-top:30px}
+  .howto-box{padding:22px 20px 20px;background:var(--sage-bg);border-radius:18px}
+  .label{font-size:10px;font-weight:700;letter-spacing:.26em;color:var(--sage-d);line-height:1.4}
+  .howto-box h2{
+    margin-top:5px;
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:clamp(20px,5.4vw,24px);
+    line-height:1.35;
+    letter-spacing:-.015em;
+    color:var(--ink);
+  }
+  .steps{list-style:none;margin-top:15px;display:grid;gap:11px}
+  .steps li{display:flex;align-items:flex-start;gap:11px;font-size:14px;line-height:1.6;color:var(--body);letter-spacing:-.01em}
+  .steps .n{
+    flex:none;width:22px;height:22px;margin-top:1px;
+    display:inline-flex;align-items:center;justify-content:center;
+    border:1px solid var(--sage-d);border-radius:50%;
+    font-family:var(--display);font-weight:600;font-size:13px;line-height:1;
+    color:var(--sage-d);
+  }
+  .steps b{font-weight:700;color:var(--ink)}
+  .howto-en{
+    margin-top:16px;padding-top:13px;
+    border-top:1px solid rgba(92,114,87,.18);
+    font-size:11px;line-height:1.65;color:var(--muted);letter-spacing:0;
+  }
+  .note{margin-top:12px;padding:0 4px;font-size:12px;line-height:1.65;color:var(--muted);letter-spacing:-.005em}
+
+  /* ---------- collection ---------- */
+  .coll-head{display:flex;align-items:center;gap:12px;margin:36px auto 16px}
+  .coll-head::before,.coll-head::after{content:'';flex:1;height:1px;background:var(--hair)}
+  .coll-head span{font-size:10px;font-weight:700;letter-spacing:.24em;color:var(--sage-d);white-space:nowrap}
+
+  .cards{display:grid;gap:24px}
+  .card{
+    background:var(--card);
+    border:1px solid var(--hair-2);
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+  .card-media{position:relative;margin:0;background:var(--sage-bg)}
+  .card-media img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+  .card-no{
+    position:absolute;top:14px;left:14px;
+    padding:3px 11px 4px;border-radius:999px;
+    background:rgba(250,248,242,.9);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    font-family:var(--display);font-weight:700;font-size:16px;line-height:1.2;letter-spacing:.08em;
+    color:var(--sage-d);
+  }
+  .card-body{padding:18px 18px 10px}
+  .card-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:5px}
+  .kicker{font-size:10.5px;font-weight:700;letter-spacing:.22em;color:var(--sage-d)}
+  .kicker-r{font-size:10.5px;font-weight:500;letter-spacing:.12em;color:var(--faint);white-space:nowrap}
+  .card-en{
+    font-family:var(--display);
+    font-weight:600;
+    font-size:clamp(24px,6.4vw,30px);
+    line-height:1.08;
+    letter-spacing:.012em;
+    color:var(--ink);
+    text-wrap:balance;
+  }
+  .card-ko{
+    margin-top:7px;
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:15.5px;
+    line-height:1.5;
+    letter-spacing:-.015em;
+    color:var(--sage-d);
+  }
+  .copy-btn{
+    margin-top:16px;width:100%;min-height:52px;padding:14px 16px;
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    border:0;border-radius:14px;cursor:pointer;
+    background:var(--sage-d);color:#FAF8F2;
+    font-family:var(--sans);font-size:15.5px;font-weight:700;letter-spacing:-.01em;line-height:1.2;
+    box-shadow:0 8px 18px rgba(92,114,87,.28);
+    transition:transform .12s ease,background-color .18s ease,box-shadow .18s ease;
+    -webkit-appearance:none;appearance:none;
+    -webkit-tap-highlight-color:transparent;touch-action:manipulation;
+  }
+  .copy-btn:active{transform:scale(.985)}
+  .copy-btn svg{flex:none;width:17px;height:17px}
+  .copy-btn .ic-check{display:none}
+  .copy-btn.copied{background:var(--ink);box-shadow:0 8px 18px rgba(38,40,42,.24)}
+  .copy-btn.copied .ic-check{display:block}
+  .copy-btn.copied .ic-copy{display:none}
+
+  .prompt{margin-top:12px;border-top:1px solid var(--hair-2)}
+  .prompt summary{
+    list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;
+    min-height:46px;padding:12px 2px 8px;cursor:pointer;
+    font-size:13.5px;font-weight:700;color:var(--sage-d);letter-spacing:-.005em;
+    -webkit-tap-highlight-color:transparent;
+    -webkit-user-select:none;user-select:none;
+  }
+  .prompt summary::-webkit-details-marker{display:none}
+  .prompt summary .chev{flex:none;width:16px;height:16px;transition:transform .2s ease}
+  .prompt[open] summary .chev{transform:rotate(180deg)}
+  .prompt .sum-close{display:none}
+  .prompt[open] .sum-close{display:inline}
+  .prompt[open] .sum-open{display:none}
+  .prompt-box{
+    margin:4px 0 10px;padding:16px 16px 6px 18px;
+    background:#F5F7F1;border:1px solid #E2E8DB;border-left:3px solid var(--sage);
+    border-radius:12px;
+    -webkit-user-select:text;user-select:text;
+  }
+  .prompt-box p{
+    font-size:13.6px;line-height:1.72;color:var(--body);letter-spacing:0;
+    word-break:normal;overflow-wrap:break-word;margin-bottom:10px;
+  }
+
+  /* ---------- footer ---------- */
+  .foot{margin-top:46px;padding-bottom:calc(46px + env(safe-area-inset-bottom))}
+  .pdf-btn{
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    min-height:54px;padding:15px 18px;border-radius:14px;
+    background:var(--ink);color:#FAF8F2;text-decoration:none;
+    font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.3;
+    box-shadow:0 10px 24px rgba(38,40,42,.18);
+    transition:transform .12s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .pdf-btn:active{transform:scale(.985)}
+  .pdf-btn .em{font-size:17px;line-height:1}
+  .foot-tag{margin-top:16px;text-align:center;font-size:13px;line-height:1.65;color:var(--body);letter-spacing:-.01em}
+  .foot-tag b{color:var(--sage-d);font-weight:700}
+  .foot-hr{border:0;height:1px;background:var(--hair);margin:26px 0 24px}
+  .brand{text-align:center;font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:.05em;color:var(--ink);line-height:1.3}
+  .closing{margin-top:14px;text-align:center;font-size:10.5px;font-weight:600;letter-spacing:.11em;color:var(--muted);line-height:1.75;text-wrap:balance}
+  .closing-kr{margin-top:6px;text-align:center;font-family:var(--serif);font-size:13px;color:var(--muted);line-height:1.6}
+  .back-wrap{text-align:center;margin-top:28px}
+  .back{
+    display:inline-block;padding:6px 2px;
+    font-size:13px;font-weight:500;color:var(--sage-d);text-decoration:none;
+    border-bottom:1px solid rgba(92,114,87,.35);letter-spacing:-.01em;
+  }
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));
+    transform:translate(-50%,14px);
+    width:max-content;max-width:calc(100vw - 28px);
+    padding:12px 18px 13px;border-radius:999px;
+    background:var(--ink);color:#FAF8F2;
+    font-size:13.5px;font-weight:600;letter-spacing:-.01em;line-height:1.4;
+    text-align:center;
+    box-shadow:0 14px 34px rgba(38,40,42,.3);
+    opacity:0;visibility:hidden;pointer-events:none;
+    transition:opacity .22s ease,transform .22s ease,visibility .22s;
+    z-index:100;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  .noscript{margin:20px auto;padding:14px 16px;border:1px solid var(--hair);border-radius:12px;font-size:13px;color:var(--muted);text-align:center}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ===== 상단 히어로 ===== -->
+  <header class="hero">
+    <figure class="hero-media">
+      <img src="/movie/assets/hero.jpg" alt="2027 MY NEXT CHAPTER — 샴페인을 들고 골드 컨페티 속에서 뒤돌아 웃는 화보" width="900" height="1126" fetchpriority="high" decoding="async">
+    </figure>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">A LITTLE ROMANCE FOR YOUR EVERYDAY</p>
+      <h1>2027 MY LIFE,<br>MY MOVIE</h1>
+      <p class="en-sub">CINEMATIC AI PORTRAIT PROMPT COLLECTION</p>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="tagline">사진 한 장으로 만드는<br>영화 같은 나의 순간</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 사용 방법 3단계 ===== -->
+    <section class="howto wrap" aria-labelledby="howto-title">
+      <div class="howto-box">
+        <p class="label">HOW TO USE</p>
+        <h2 id="howto-title">사용 방법 3단계</h2>
+        <ol class="steps">
+          <li><span class="n" aria-hidden="true">1</span><span>ChatGPT를 엽니다.</span></li>
+          <li><span class="n" aria-hidden="true">2</span><span>얼굴이 선명한 내 사진 1장을 첨부합니다.</span></li>
+          <li><span class="n" aria-hidden="true">3</span><span>원하는 카드의 <b>[프롬프트 복사하기]</b>를 톡! 눌러 <b>붙여 넣습니다.</b></span></li>
+        </ol>
+        <p class="howto-en" lang="en">Upload your portrait photo, choose your favorite prompt below, and paste it into ChatGPT. Generate each portrait separately.</p>
+      </div>
+      <p class="note">이미지 생성 결과는 사용하는 AI 모델과 원본 사진의 각도·조명에 따라 달라질 수 있어요.</p>
+    </section>
+
+    <!-- ===== 프롬프트 5종 ===== -->
+    <div class="coll-head wrap" aria-hidden="true"><span>THE PROMPTS · 01 — 05</span></div>
+    <section class="wrap" aria-label="2027 MY LIFE, MY MOVIE 프롬프트 5종">
+      <div class="cards" id="cards"></div>
+      <noscript><p class="noscript">카드를 보려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
+    </section>
+  </main>
+
+  <!-- ===== 하단 마무리 ===== -->
+  <footer class="foot">
+    <div class="wrap">
+      <a class="pdf-btn" href="https://drive.google.com/file/d/1dnD5f2wCtBevrkmwJzaaDR6nEqdql-qO/view?usp=drivesdk" target="_blank" rel="noopener">
+        <span class="em" aria-hidden="true">📄</span><span>기존 화보 PDF도 저장하기</span>
+      </a>
+      <p class="foot-tag">완성된 사진을 올리실 때 <b>@ming_dreaming</b> 을 태그해 주시면 함께 감상할게요!</p>
+      <hr class="foot-hr">
+      <p class="brand">Dreaming Moment · @ming_dreaming</p>
+      <p class="closing">2027, BE THE MAIN CHARACTER OF YOUR OWN LIFE.</p>
+      <p class="closing-kr">당신의 꿈꾸는 순간을 응원합니다.</p>
+      <div class="back-wrap"><a class="back" href="/">← 웹 명함으로 돌아가기</a></div>
+    </div>
+  </footer>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     ① 카드 5개 데이터 — 사진·제목·프롬프트를 바꾸려면 여기만 고치면 됩니다.
+        · img    : movie/assets/ 안의 사진 파일 경로 (예: "/movie/assets/01.jpg")
+        · en     : 영문 제목   · ko : 한글 제목
+        · prompt : 복사·표시될 프롬프트 원문 (백틱 ` 사이를 통째로 교체)
+     ═══════════════════════════════════════════════════════════════ -->
+<script>
+window.MOVIE_CARDS = [
+  {
+    en: "NEW YEAR'S EVE CHAMPAGNE TOAST",
+    ko: "2027, 샴페인과 별빛의 밤",
+    img: "/movie/assets/01.jpg",
+    prompt: `Preserve the facial features, face shape, natural identity, and recognizable likeness of the person in the uploaded reference photo as closely as possible.
+
+Create a luminous, celebratory cinematic nighttime portrait on a high-rise rooftop terrace overlooking a sparkling city skyline on New Year's Eve.
+
+The person sits gracefully turning back over their shoulder toward the camera with a radiant, warm, joyful smile, gently holding a crystal flute of sparkling champagne.
+
+Outfit: a champagne-ivory satin slip evening dress with delicate spaghetti straps, minimalist gold hoop earrings, and naturally wind-swept wavy dark hair.
+
+Atmosphere: golden confetti softly drifting through the night air with natural motion blur, warm candlelight and white flowers on a small metallic side table in the foreground, and glowing golden city bokeh in the background.
+
+Photography: 35mm analog film mixed with luxury editorial cinema, soft warm rim lighting, delicate film grain, natural skin texture, shallow depth of field, rich champagne-gold and deep charcoal color grading.
+
+Make the scene feel like an unforgettable candid moment celebrating the start of a bright new year rather than a stiff studio shoot.
+
+Vertical 4:5 portrait, high-resolution photorealistic photography. No excessive skin retouching, facial distortion, artificial beauty filters, text, or watermark.`
+  },
+  {
+    en: "THE WARMTH OF A CUP OF COFFEE",
+    ko: "커피 한 잔의 온도",
+    img: "/movie/assets/02.jpg",
+    prompt: `Preserve the natural facial features, expression, and recognizable identity of the person in the uploaded reference photo as closely as possible.
+
+Create a warm and nostalgic cinematic portrait of the person standing outside a softly illuminated convenience store late at night, holding a takeaway cup of coffee and looking gently toward the camera.
+
+Outfit: a vintage dark brown leather jacket, a soft ivory knit sweater, minimalist gold hoop earrings, and naturally flowing hair.
+
+Atmosphere: warm storefront lighting contrasting with the cool night air, softly blurred car headlights, rain-slicked pavement, and quiet city lights.
+
+Photography: nostalgic Japanese slice-of-life cinema aesthetic, 35mm analog film, warm brown tones, delicate film grain, soft halation, and natural candid composition.
+
+Make the image feel intimate, comforting, and effortlessly romantic, as if captured by a close friend during an ordinary evening.
+
+Vertical 9:16 portrait, high-resolution photorealistic photography. No excessive skin retouching, facial distortion, text, or watermark.`
+  },
+  {
+    en: "A MORNING IN PARIS WITH WHITE FLOWERS",
+    ko: "파리의 아침과 하얀 꽃다발",
+    img: "/movie/assets/03.jpg",
+    prompt: `Preserve the facial features, face shape, natural identity, and recognizable likeness of the person in the uploaded reference photo as closely as possible.
+
+Create a radiant, poetic daytime cinematic portrait on a classic sunlit European boulevard in Paris. The person walks along the wide stone sidewalk holding a lush bouquet of fresh white peonies wrapped in cream paper, turning gracefully over their shoulder toward the camera with a soft, genuine smile.
+
+Outfit: an oversized warm beige wool coat, a cream shoulder bag with a delicate gold chain strap, minimalist gold hoop earrings, and naturally wind-swept wavy dark hair catching the morning sunlight.
+
+Atmosphere: soft golden morning backlighting, historic Haussmann buildings, classic black streetlamp, softly blurred pedestrians and outdoor cafe tables in the background.
+
+Photography: French romantic cinema aesthetic, 35mm analog film, airy luminous exposure, delicate film grain, natural skin texture, shallow depth of field, warm cream and sunlit beige color grading.
+
+Make the scene feel like an effortless, joyful morning scene from a romantic film.
+
+Vertical 4:5 portrait, high-resolution photorealistic photography. No excessive skin retouching, facial distortion, artificial beauty filters, text, or watermark.`
+  },
+  {
+    en: "CHERRY BLOSSOMS IN SOFT PINK LIGHT",
+    ko: "핑크빛 벚꽃 밤거리",
+    img: "/movie/assets/04.jpg",
+    prompt: `Preserve the facial features, face shape, natural identity, and recognizable likeness of the person in the uploaded reference photo as closely as possible.
+
+Create a dreamy, ethereal nighttime cinematic portrait standing beneath softly illuminated pink cherry blossoms along a quiet city street. The person turns back over their shoulder toward the camera with a gentle, wistful smile, bathed in soft glowing backlight.
+
+Outfit: a sheer, airy ivory chiffon blouse with delicate puffed sleeves, minimalist gold hoop earrings, and long naturally wavy dark hair fluttering softly in the evening breeze with luminous hair rim light.
+
+Atmosphere: soft pastel-pink cherry blossom bokeh filling the left side, warm golden streetlights and softly blurred urban lights in the background, delicate dreamy haze.
+
+Photography: nostalgic romantic cinema aesthetic, 35mm analog film, soft lens bloom, organic film grain, low contrast, delicate pastel-pink and warm ivory color grading, natural skin texture.
+
+Make the scene feel intimate, serene, and like a treasured memory from a romantic movie.
+
+Vertical 4:5 portrait, high-resolution photorealistic photography. No excessive skin retouching, facial distortion, artificial beauty filters, text, or watermark.`
+  },
+  {
+    en: "RAINY CITY ROMANCE",
+    ko: "비에 젖은 도시의 낭만",
+    img: "/movie/assets/05.jpg",
+    prompt: `Preserve the facial features, face shape, natural identity, and recognizable likeness of the person in the uploaded reference photo as closely as possible.
+
+Create a dreamy cinematic portrait of the person walking through a rain-soaked urban alley at night, naturally turning toward the camera with a gentle, confident smile.
+
+Outfit: an elegant ivory silk blouse, black high-waisted trousers, minimalist gold hoop earrings, and naturally wind-swept hair.
+
+Atmosphere: wet pavement reflecting soft pink and teal city lights, blurred storefronts, dreamy bokeh, and subtle atmospheric haze.
+
+Photography: 35mm analog film, delicate film grain, soft light diffusion, low contrast, shallow depth of field, romantic cinematic color grading.
+
+Make the scene feel like a spontaneous moment captured in a romantic movie rather than a staged fashion shoot.
+
+Vertical 9:16 portrait, high-resolution photorealistic photography. No excessive skin retouching, facial distortion, artificial beauty filters, text, or watermark.`
+  }
+];
+</script>
+
+<!-- ② 카드 렌더링 + 원클릭 복사 -->
+<script>
+(function () {
+  var cardsEl = document.getElementById('cards');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  var CARDS = window.MOVIE_CARDS || [];
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  /* ---------- 카드 렌더링 ---------- */
+  function renderCards() {
+    var total = pad(CARDS.length);
+    var html = '';
+    CARDS.forEach(function (c, i) {
+      var no = pad(i + 1);
+      var paras = String(c.prompt || '').split(/\n\s*\n/).map(function (p) {
+        return '<p>' + esc(p.trim()) + '</p>';
+      }).join('');
+      html +=
+        '<article class="card" id="scene-' + no + '" aria-labelledby="scene-title-' + no + '">' +
+          '<figure class="card-media">' +
+            '<img src="' + esc(c.img) + '" alt="' + esc(c.en + ' 화보 예시 — ' + c.ko) + '" width="720" height="900" loading="lazy" decoding="async">' +
+            '<span class="card-no" aria-hidden="true">' + no + '</span>' +
+          '</figure>' +
+          '<div class="card-body">' +
+            '<div class="card-top">' +
+              '<span class="kicker">PROMPT ' + no + '</span>' +
+              '<span class="kicker-r">' + no + ' / ' + total + '</span>' +
+            '</div>' +
+            '<h3 class="card-en" id="scene-title-' + no + '">' + esc(c.en) + '</h3>' +
+            '<p class="card-ko">' + esc(c.ko) + '</p>' +
+            '<button class="copy-btn" type="button" data-idx="' + i + '">' +
+              '<svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>' +
+              '<svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11"/></svg>' +
+              '<span class="copy-label">프롬프트 복사하기</span>' +
+            '</button>' +
+            '<details class="prompt">' +
+              '<summary>' +
+                '<span class="sum-open">원문 보기</span><span class="sum-close">원문 접기</span>' +
+                '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>' +
+              '</summary>' +
+              '<div class="prompt-box" lang="en">' + paras + '</div>' +
+            '</details>' +
+          '</div>' +
+        '</article>';
+    });
+    cardsEl.innerHTML = html;
+  }
+
+  /* ---------- 토스트 ---------- */
+  function showToast(msg, ms) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, ms || 2600);
+  }
+
+  /* ---------- 복사: 최신 Clipboard API + textarea/execCommand 폴백 ---------- */
+  var isIOS = /ipad|iphone|ipod/i.test(navigator.userAgent) ||
+              (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:0;left:0;width:2px;height:2px;padding:0;border:0;outline:0;box-shadow:none;background:transparent;opacity:0;font-size:16px;';
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      if (isIOS) {
+        /* iOS(사파리·인스타 인앱): contentEditable + Range 선택 방식 */
+        ta.readOnly = false;
+        ta.contentEditable = 'true';
+        var range = document.createRange();
+        range.selectNodeContents(ta);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        ta.setSelectionRange(0, 999999);
+      } else {
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, 999999);
+      }
+      ok = document.execCommand('copy');
+    } catch (e) { ok = false; }
+    try { document.body.removeChild(ta); } catch (e) {}
+    return !!ok;
+  }
+
+  function copyText(text) {
+    return new Promise(function (resolve) {
+      /* iOS는 사용자 제스처 안에서 동기 복사가 가장 확실 → 먼저 시도 */
+      if (isIOS) {
+        if (legacyCopy(text)) return resolve(true);
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(function () { resolve(true); }, function () { resolve(false); });
+          return;
+        }
+        return resolve(false);
+      }
+      /* Android·데스크톱: Clipboard API → 실패 시 execCommand 폴백 */
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(
+          function () { resolve(true); },
+          function () { resolve(legacyCopy(text)); }
+        );
+        return;
+      }
+      resolve(legacyCopy(text));
+    });
+  }
+
+  function findCopyBtn(target) {
+    var t = target;
+    while (t && t !== cardsEl) {
+      if (t.classList && t.classList.contains('copy-btn')) return t;
+      t = t.parentNode;
+    }
+    return null;
+  }
+
+  function markCopied(btn) {
+    var label = btn.querySelector('.copy-label');
+    if (!label) return;
+    if (!btn._origLabel) btn._origLabel = label.textContent;
+    if (btn._t) clearTimeout(btn._t);
+    btn.classList.add('copied');
+    label.textContent = '복사 완료!';
+    btn._t = setTimeout(function () {
+      btn.classList.remove('copied');
+      label.textContent = btn._origLabel;
+    }, 2400);
+  }
+
+  /* 복사가 끝내 막혔을 때: 원문을 펼치고 전체 선택해 직접 복사할 수 있게 */
+  function selectPrompt(idx) {
+    var cardEl = document.getElementById('scene-' + pad(idx + 1));
+    if (!cardEl) return;
+    var d = cardEl.querySelector('details');
+    if (d) d.open = true;
+    var box = cardEl.querySelector('.prompt-box');
+    if (!box) return;
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(box);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
+
+  cardsEl.addEventListener('click', function (e) {
+    var btn = findCopyBtn(e.target);
+    if (!btn) return;
+    var idx = parseInt(btn.getAttribute('data-idx'), 10);
+    var card = CARDS[idx];
+    if (!card) return;
+    copyText(card.prompt).then(function (ok) {
+      if (ok) {
+        markCopied(btn);
+        showToast('✅ 복사 완료! ChatGPT에 붙여 넣으세요', 2600);
+      } else {
+        selectPrompt(idx);
+        showToast('복사가 안 되면 선택된 원문을 길게 눌러 복사해 주세요', 3400);
+      }
+    });
+  });
+
+  renderCards();
+})();
+</script>
+</body>
+</html>
